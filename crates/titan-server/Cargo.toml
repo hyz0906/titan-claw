@@ -1,0 +1,50 @@
+[package]
+name = "titan-server"
+version.workspace = true
+edition.workspace = true
+description = "HTTP Server for Titan-Claw multi-agent framework"
+
+[[bin]]
+name = "titan-server"
+path = "src/main.rs"
+
+[dependencies]
+# Internal crates
+titan-core = { path = "../titan-core" }
+titan-agent = { path = "../titan-agent" }
+titan-session = { path = "../titan-session" }
+titan-llm = { path = "../titan-llm" }
+titan-memory = { path = "../titan-memory" }
+
+# HTTP framework
+axum = "0.8"
+tower = "0.5"
+tower-http = { version = "0.6", features = ["cors", "trace"] }
+
+# Async runtime
+tokio.workspace = true
+
+# Serialization
+serde.workspace = true
+serde_json.workspace = true
+
+# Error handling
+thiserror.workspace = true
+anyhow.workspace = true
+
+# Logging
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+# UUID
+uuid.workspace = true
+
+# Date/time
+chrono.workspace = true
+
+# Streaming
+tokio-stream = "0.1"
+futures-util = "0.3"
+
+[dev-dependencies]
+tempfile.workspace = true

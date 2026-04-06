@@ -1,0 +1,16 @@
+[package]
+name = "titan-tests"
+version.workspace = true
+edition.workspace = true
+description = "Integration tests for Titan-Claw"
+
+[dependencies]
+titan-core = { path = "../titan-core" }
+titan-memory = { path = "../titan-memory" }
+titan-session = { path = "../titan-session" }
+titan-security = { path = "../titan-security" }
+titan-embeddings = { path = "../titan-embeddings" }
+titan-scheduler = { path = "../titan-scheduler" }
+titan-vault = { path = "../titan-vault" }
+titan-skill = { path = "../titan-skill" }
+tokio = { workspace = true }

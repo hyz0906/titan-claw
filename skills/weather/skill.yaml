@@ -1,0 +1,44 @@
+# 天气查询 Skill
+name: weather
+description: 提供天气查询功能，帮助用户获取实时天气信息和天气预报
+triggers:
+  - 天气
+  - 查询天气
+  - 天气预报
+  - 今天天气
+  - 明天天气
+  - weather
+  - 气温
+  - 温度
+
+tools:
+  - name: get_current_weather
+    description: 获取当前天气状况
+    parameters:
+      type: object
+      properties:
+        location:
+          type: string
+          description: 城市名称或位置
+      required:
+        - location
+
+  - name: get_forecast
+    description: 获取天气预报
+    parameters:
+      type: object
+      properties:
+        location:
+          type: string
+          description: 城市名称或位置
+        days:
+          type: integer
+          description: 预报天数 (1-7)
+          default: 3
+      required:
+        - location
+
+prompts:
+  - 你是一个专业的天气助手。请根据用户的需求提供准确的天气信息。
+  - 在回答天气问题时，请包含温度、天气状况、湿度、风力等信息。
+  - 如果用户提供的位置无法查询，请提示用户检查城市名称或提供更详细的位置信息。

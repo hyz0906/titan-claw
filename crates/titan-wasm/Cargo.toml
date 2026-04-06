@@ -1,0 +1,20 @@
+[package]
+name = "titan-wasm"
+version.workspace = true
+edition.workspace = true
+description = "Wasm sandbox runtime for Titan-Claw tool execution"
+
+[dependencies]
+titan-core = { path = "../titan-core" }
+thiserror.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+wasmtime.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+tokio = { workspace = true, features = ["rt", "macros"] }
+wat = "1"

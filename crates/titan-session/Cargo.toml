@@ -1,0 +1,23 @@
+[package]
+name = "titan-session"
+version.workspace = true
+edition.workspace = true
+description = "Session management for Titan-Claw multi-agent conversations"
+
+[dependencies]
+thiserror.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+async-trait = "0.1"
+uuid.workspace = true
+chrono.workspace = true
+futures = "0.3"
+
+# SQLite support
+rusqlite = { version = "0.32", features = ["bundled"] }
+
+[dev-dependencies]
+tempfile.workspace = true

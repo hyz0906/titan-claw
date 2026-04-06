@@ -1,0 +1,23 @@
+[package]
+name = "titan-llm"
+version.workspace = true
+edition.workspace = true
+description = "LLM Client traits and implementations for Titan-Claw"
+
+[dependencies]
+thiserror.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+async-trait = "0.1"
+reqwest = { version = "0.12", features = ["json", "stream"] }
+futures-util = "0.3"
+tokio-stream = "0.1"
+
+# Internal dependencies
+titan-mcp = { path = "../titan-mcp" }
+
+[dev-dependencies]
+tempfile.workspace = true
+wiremock = "0.6"

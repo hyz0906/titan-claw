@@ -1,0 +1,21 @@
+[package]
+name = "titan-agent"
+version.workspace = true
+edition.workspace = true
+description = "Actor-model Multi-Agent orchestration for Titan-Claw"
+
+[dependencies]
+titan-core = { path = "../titan-core" }
+titan-memory = { path = "../titan-memory" }
+titan-llm = { path = "../titan-llm" }
+thiserror.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+async-trait = "0.1"
+uuid = { version = "1", features = ["v4"] }
+
+[dev-dependencies]
+tempfile.workspace = true

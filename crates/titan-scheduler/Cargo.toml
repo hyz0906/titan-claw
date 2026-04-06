@@ -1,0 +1,13 @@
+[package]
+name = "titan-scheduler"
+version.workspace = true
+edition.workspace = true
+description = "Cron-based task scheduler for Titan-Claw"
+
+[dependencies]
+titan-core = { path = "../titan-core" }
+tokio.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+chrono.workspace = true
+async-trait = "0.1"

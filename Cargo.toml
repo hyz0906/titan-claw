@@ -1,0 +1,59 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/titan-core",
+    "crates/titan-memory",
+    "crates/titan-session",
+    "crates/titan-wasm",
+    "crates/titan-mcp",
+    "crates/titan-llm",
+    "crates/titan-agent",
+    "crates/titan-config",
+    "crates/titan-server",
+    "crates/titan-skill",
+    "crates/titan-security",
+    "crates/titan-embeddings",
+    "crates/titan-scheduler",
+    "crates/titan-vault",
+    "crates/titan-channels",
+    "crates/titan-tests",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+authors = ["Titan-Claw Team"]
+license = "MIT"
+repository = "https://github.com/titan-claw/titan-claw"
+description = "High-performance, secure Multi-Agent framework with Wasm sandboxing"
+
+[workspace.dependencies]
+# Error handling
+thiserror = "2"
+anyhow = "1"
+
+# Async runtime
+tokio = { version = "1", features = ["full"] }
+futures-util = "0.3"
+
+# Serialization
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+
+# Wasm runtime
+wasmtime = "29"
+wasmtime-wasi = "29"
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+
+# Testing
+tempfile = "3"
+
+# UUID generation
+uuid = { version = "1", features = ["v4", "serde"] }
+
+# Date/time
+chrono = { version = "0.4", features = ["serde"] }

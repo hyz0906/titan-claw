@@ -1,0 +1,15 @@
+[package]
+name = "titan-security"
+version.workspace = true
+edition.workspace = true
+description = "Security utilities for Titan-Claw: injection detection, data sanitization, audit logging"
+
+[dependencies]
+thiserror.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+regex = "1"
+
+[dev-dependencies]
+tempfile.workspace = true

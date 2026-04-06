@@ -1,0 +1,23 @@
+# Titan-Claw Configuration
+
+llm:
+  # API key for your LLM provider (or set TITAN_LLM_API_KEY env var)
+  api_key: ""
+  # Base URL of the LLM API endpoint
+  base_url: "https://api.openai.com/v1"
+  # Model identifier
+  model: "gpt-4o"
+  # Sampling temperature (0.0 - 2.0)
+  temperature: 0.7
+  # Maximum tokens in completion response
+  max_tokens: 4096
+
+server:
+  # Bind address
+  host: "127.0.0.1"
+  # Bind port
+  port: 3000
+
+database:
+  # Path to the SQLite database file
+  path: "./data/titan.db"
